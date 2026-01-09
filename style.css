@@ -710,6 +710,7 @@ margin-block: 150px;
 
 .feedback {
     background-color: #FDF6ED;
+    margin-block: 150px;
 }
 .left-foto-men {
     position: relative;
@@ -793,4 +794,56 @@ margin-block: 150px;
 
 }
 
+.subscription-form {
+    margin-block: 298px;
+  
+}
+
+.leftbox-text {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.leftbox-text__title {
+    font-size: var(--font-size-biggest);
+    width: 694px;
+    margin-bottom: 40px;
+}
+
+.leftbox-text__description {
+    width: 567px;
+    font-size: 20px;
+    color: var(--color-Shade);
+}
+
+.subscribe-form {
+    border: 1px solid #C8F3F9;
+    width: 715px;
+    border-radius: 20px;
+    padding: 16px;
+    display: inline-block;
+    margin-left: 200px;
+   
+    
+}
+.subscribe-form__email {
+   border: none;
+}
+
+.subscribe-form__btn {
+    font-size: 20px;
+    background-color: #13A6BA;
+    color: #ffffff;
+    padding: 21px 46px;
+    border-radius: 15px;
+    border: none;
+    margin-left: 317px;
+}
+
+.subscription-form__image1 {
+    position: absolute;
+    right: -30px;
+    bottom: 15px;
+    z-index: -1;
+}
 
